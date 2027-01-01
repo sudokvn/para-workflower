@@ -16,15 +16,15 @@
 	"license": "Unlicense",
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.12",
 		"esbuild": "^0.28.2",
 		"eslint": "^10.15.0",
 		"eslint-plugin-obsidianmd": "^0.6.0",
-		"globals": "^17.14.0",
+		"globals": "^17.15.1",
 		"jiti": "^2.7.0",
 		"obsidian": "1.14.4",
 		"typescript": "~6.0.3",
-		"typescript-eslint": "^8.74.0"
+		"typescript-eslint": "^8.77.0"
 	},
 	"repository": {
 		"type": "git",
